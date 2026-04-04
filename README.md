@@ -53,6 +53,37 @@
 
 <!-- TODO: remove this Introduction after having a page/section specifically on OFT Adapter that we can link to under Prerequisite Knowledge -->
 
+## My Latest Deployments
+
+Here are the latest deployment addresses for the JPYC OFT cross-chain bridge across the testnets:
+
+**Ethereum Sepolia (Endpoint ID: 40161)**
+- `Wrapped Asset (JPYC)`: `0xE7C3D8C9a439feDe00D2600032D5dB0Be71C3c29`
+- `MyOFTAdapter`: `0x6864e0Cc0F7ac184Bd5B269CF535Bd49C13EcaEb`
+- `MyERC20Mock` *(Unused)*: `0xA763f99140Ca4AF45D20f46073A5D2129bf9a953`
+
+**Arbitrum Sepolia (Endpoint ID: 40231)**
+- `MyOFT`: `0xA763f99140Ca4AF45D20f46073A5D2129bf9a953`
+- `MyERC20Mock` *(Unused)*: `0xd43D28Dc08F4702DFCE77142f92f6c58E2ef2a48`
+
+**Base Sepolia (Endpoint ID: 40245)**
+- `MyOFT`: `0x6864e0Cc0F7ac184Bd5B269CF535Bd49C13EcaEb`
+- `MyERC20Mock` *(Unused)*: `0xd43D28Dc08F4702DFCE77142f92f6c58E2ef2a48`
+
+### Cross-Chain Test Transactions
+
+- **Ethereum Sepolia 1 JPYC -> Arbitrum Sepolia**
+  - Etherscan: [0x46d67ca41ac04c7b65147ed58e387bbba5bfee5a525141b61362b0cf47c4575e](https://sepolia.etherscan.io/tx/0x46d67ca41ac04c7b65147ed58e387bbba5bfee5a525141b61362b0cf47c4575e)
+  - LayerZero Scan: [Tracking Link](https://testnet.layerzeroscan.com/tx/0x46d67ca41ac04c7b65147ed58e387bbba5bfee5a525141b61362b0cf47c4575e)
+
+- **Ethereum Sepolia 1 JPYC -> Base Sepolia**
+  - Etherscan: [0x22b8d917662dcecb994b04df8f11bcd5fd69dd9c47af74ed073f0ec4ed405a98](https://sepolia.etherscan.io/tx/0x22b8d917662dcecb994b04df8f11bcd5fd69dd9c47af74ed073f0ec4ed405a98)
+  - LayerZero Scan: [Tracking Link](https://testnet.layerzeroscan.com/tx/0x22b8d917662dcecb994b04df8f11bcd5fd69dd9c47af74ed073f0ec4ed405a98)
+
+- **Base Sepolia 1 MyOFT -> Arbitrum Sepolia**
+  - Basescan: [0xcf543899da055017e4a61a0c2bbd962adb8d0f61f22ab2e38ffcb7f6c293651c](https://sepolia.basescan.org/tx/0xcf543899da055017e4a61a0c2bbd962adb8d0f61f22ab2e38ffcb7f6c293651c)
+  - LayerZero Scan: [Tracking Link](https://testnet.layerzeroscan.com/tx/0xcf543899da055017e4a61a0c2bbd962adb8d0f61f22ab2e38ffcb7f6c293651c)
+
 ## Requirements
 
 - `Node.js` - ` >=18.16.0`
